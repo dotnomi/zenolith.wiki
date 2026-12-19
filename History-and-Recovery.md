@@ -4,6 +4,7 @@
 - [The History panel](#the-history-panel)
 - [Unsaved changes](#unsaved-changes)
 - [Crash recovery](#crash-recovery)
+- [Crash reports](#crash-reports)
 
 ## Undo and redo
 
@@ -36,3 +37,16 @@ all of them; click a thumbnail to see the image.
 Zenolith backs up images with unsaved changes in the background. If it closes unexpectedly, the next
 start offers to recover them. A recovered image remembers its file: **Save** writes to the original
 file as usual.
+
+## Crash reports
+
+If Zenolith crashes, a dialog says so and saves a report on your computer. Nothing is sent on its
+own.
+
+- **Report on GitHub** opens a new issue in your browser with the error and your system already
+  filled in, and shows the report zip in your file manager. Drag the zip into the issue to attach
+  it. You need a GitHub account.
+- **Show what the report contains** lists everything in the zip before you share it: the version,
+  the error with its stack trace, your last actions and warnings, and the system details from
+  **Settings → Diagnostics**. Image content and file names are never part of it.
+- Reports are kept in `~/.local/state/zenolith/crashes`; the five newest stay.

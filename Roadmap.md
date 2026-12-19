@@ -43,7 +43,19 @@ Zenolith tells you when a new version is out.
 **Done when** a new build in your channel shows up in Zenolith within a day, and the AppImage
 replaces itself after one click.
 
-### 3. Plugins
+### 3. Report a crash in two clicks
+
+When Zenolith crashes, it says so and helps you report it.
+
+- A dialog right after the crash, with what went wrong and the full report to look at
+- **Report** opens a prefilled issue on GitHub and shows a zip with the details to drop into it
+- The report holds the version, the error, the last actions and your system, but never image
+  content, file names or your user name
+
+**Done when** a crash leads to an issue with everything needed to find the bug, without asking the
+reporter anything else.
+
+### 4. Plugins
 
 Extend Zenolith with your own effects, adjustments and file formats.
 
@@ -53,14 +65,14 @@ Extend Zenolith with your own effects, adjustments and file formats.
 
 **Done when** a plugin from a separate repository can be installed and works like a built-in effect.
 
-### 4. Modern file formats
+### 5. Modern file formats
 
 Open and save HEIC, AVIF, JPEG XL and JPEG XR with the same save options as the other formats.
 
 **Done when** photos from current phones open directly and can be saved back without losing color
 profiles or metadata.
 
-### 5. First stable release
+### 6. First stable release
 
 The first release for everyday use, numbered like every release by year, month and a running number
 (for example `2027.3.412`): packages in the repositories, a full changelog and a user guide.

@@ -10,6 +10,7 @@ Open the settings with the **gear** in the title bar. Changes take effect immedi
 - [Pen & Tablet](#pen--tablet)
 - [Graphics](#graphics)
 - [Color Management](#color-management)
+- [Updates](#updates)
 - [Diagnostics](#diagnostics)
 
 ## User Interface
@@ -56,6 +57,27 @@ Hardware acceleration is not available yet.
 **Use image color profiles for display** converts images from their color profile to the profile of
 your screen (assigned in the system settings under *Color*). The image itself stays unchanged. The
 page also shows the profile of the current image and of your screen.
+
+## Updates
+
+| Setting | Meaning |
+|---|---|
+| Check for updates automatically | Looks for a new version at start and then once a day. Zenolith asks once before it ever goes online. |
+| Channel | **Release**: stable versions for everyday use. **Nightly**: a build of every change, with the newest features and possibly new bugs. |
+| Check Now | Looks for a new version right away |
+| Show Update | Opens the update dialog when a new version is available |
+
+When a new version is out, an **Update** button appears in the title bar. What happens then depends
+on how you installed Zenolith:
+
+- **AppImage:** **Install** downloads the new AppImage and replaces the file you started, after its
+  signature and checksum are checked. **Restart Now** starts the new version.
+- **Package (PPA, COPR, AUR):** your package manager installs the update with your normal system
+  updates; Zenolith only tells you about it and shows the command.
+- **Built from source:** no automatic checks.
+
+To look for updates, Zenolith downloads a small file from the GitHub release page of the channel.
+Nothing about you or your images is sent.
 
 ## Diagnostics
 

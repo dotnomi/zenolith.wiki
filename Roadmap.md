@@ -19,6 +19,8 @@ from the user interface down to packaging, and ships on its own.
 | **Crash reports** | After a crash, a dialog with the full report and a prefilled issue on GitHub; nothing leaves your computer unless you attach it. |
 | **Nightly builds** | AppImage, Debian and Fedora packages for PCs and ARM for every change, to try new features [before they are released](https://github.com/dotnomi/zenolith-nightly/releases). |
 | **Package repositories** | Nightly builds in a PPA for Ubuntu and a COPR for Fedora, updated with the system. |
+| **Stay up to date** | A *Release* or *Nightly* channel in the settings, a notice and an update button when a new version is out, and an AppImage that updates itself with a checked signature. |
+| **Modern file formats** | Open and save HEIC, AVIF, JPEG XL and JPEG XR, with color profiles and metadata. |
 
 ## Before the first stable release
 
@@ -26,26 +28,14 @@ from the user interface down to packaging, and ships on its own.
 
 Install and update Zenolith with the package manager you already use.
 
-- An install command for any distribution
+- ~~An install command for any distribution~~ done, see [Installation](Installation#install-script)
 - ~~A PPA for Ubuntu and its derivatives~~ done, also a COPR for Fedora
 - A package in the AUR for Arch Linux (waiting for AUR registration, [#7](https://github.com/dotnomi/zenolith/issues/7))
 
 **Done when** `apt install zenolith`, `dnf install zenolith` or `yay -S zenolith` works and updates
 arrive with the system updates.
 
-### 2. Stay up to date
-
-Zenolith tells you when a new version is out.
-
-- Choose a channel in the settings: *Release* or *Nightly*
-- A notice at start when an update is available, and an update button in the title bar
-- The AppImage updates itself, with a checked signature
-- Asks once before it ever goes online
-
-**Done when** a new build in your channel shows up in Zenolith within a day, and the AppImage
-replaces itself after one click.
-
-### 3. Plugins
+### 2. Plugins
 
 Extend Zenolith with your own effects, adjustments and file formats.
 
@@ -55,14 +45,7 @@ Extend Zenolith with your own effects, adjustments and file formats.
 
 **Done when** a plugin from a separate repository can be installed and works like a built-in effect.
 
-### 4. Modern file formats
-
-Open and save HEIC, AVIF, JPEG XL and JPEG XR with the same save options as the other formats.
-
-**Done when** photos from current phones open directly and can be saved back without losing color
-profiles or metadata.
-
-### 5. First stable release
+### 3. First stable release
 
 The first release for everyday use, numbered like every release by year, month and a running number
 (for example `2027.3.412`): packages in the repositories, a full changelog and a user guide.

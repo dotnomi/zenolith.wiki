@@ -4,6 +4,7 @@ change and contains the newest features. All packages are available for PCs (x86
 
 ## Contents
 
+- [Install script](#install-script)
 - [Ubuntu and derivatives](#ubuntu-and-derivatives)
 - [Fedora](#fedora)
 - [Arch Linux](#arch-linux)
@@ -11,6 +12,22 @@ change and contains the newest features. All packages are available for PCs (x86
 - [Single package files](#single-package-files)
 - [Build from source](#build-from-source)
 - [Uninstall](#uninstall)
+
+## Install script
+
+One command for any distribution. It picks the right way for your system (PPA on Ubuntu, COPR on
+Fedora, a package built with `makepkg` on Arch Linux, otherwise the AppImage in `~/.local/bin`)
+and asks what to do: install, update or remove, which channel and which version.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/dotnomi/zenolith/main/packaging/install.sh | sh
+```
+
+If Zenolith is running, the script asks you to close it first. Older versions are installed as
+AppImage. For scripts, `--help` lists the options (`--install`, `--update`, `--uninstall`,
+`--channel`, `--version`, `--yes`, `--dry-run`).
+
+Prefer to do it by hand? The sections below show each way.
 
 ## Ubuntu and derivatives
 
@@ -69,7 +86,8 @@ installs the package. To update later, run `makepkg -si` in the same folder agai
 chmod +x Zenolith-nightly-*-$(uname -m).AppImage && ./Zenolith-nightly-*-$(uname -m).AppImage
 ```
 
-The AppImage needs no installation and changes nothing on your system. It does not update itself.
+The AppImage needs no installation and changes nothing on your system. It tells you when a new
+build is out and replaces itself after one click, see [Settings → Updates](Settings#updates).
 To get a menu entry, "Open With" for images and `.pdn` thumbnails in the file manager, use
 **Register with System** in [Settings → User Interface](Settings#user-interface).
 
@@ -117,6 +135,12 @@ sudo dnf copr remove dotnomi/zenolith-nightly
 
 ```bash
 sudo pacman -R zenolith-git
+```
+
+- **Install script:** run it again and choose *Remove*, or:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/dotnomi/zenolith/main/packaging/install.sh | sh -s -- --uninstall
 ```
 
 - **AppImage:** delete the file. If you registered it with the system, click **Unregister** in the

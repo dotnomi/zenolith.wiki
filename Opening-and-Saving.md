@@ -20,6 +20,14 @@
 | BMP | `.bmp` | no | bit depth |
 | TGA | `.tga` | no | bit depth, RLE compression |
 | DirectDraw Surface | `.dds` | no | compression format, error metric, mip maps, cube maps |
+| HEIC | `.heic`, `.heif`, `.hif` | no | quality |
+| AVIF | `.avif` | no | quality, lossless, lossless alpha, encoder preset, chroma subsampling |
+| JPEG XL | `.jxl` | no | quality, lossless, effort |
+| JPEG XR | `.jxr`, `.wdp`, `.wmp`, `.hdp` | no | quality, bit depth |
+
+HEIC and AVIF photos from phones open turned the right way up. Saving HEIC and AVIF needs an
+encoder on your system; the AppImage brings its own. If none is found, the format is only offered
+for opening.
 
 With fewer colors than the image has (for example 8-bit), you choose the dithering and how
 transparent pixels are handled. Images with another color profile can be converted to sRGB when

@@ -88,6 +88,15 @@ chmod +x Zenolith-nightly-*-$(uname -m).AppImage && ./Zenolith-nightly-*-$(uname
 
 The AppImage needs no installation and changes nothing on your system. It tells you when a new
 build is out and replaces itself after one click, see [Settings → Updates](Settings#updates).
+
+HEIC photos need the HEVC codec, which is patented and therefore not part of the AppImage. To open
+them, install it once:
+
+```bash
+sudo apt install libheif-plugin-libde265
+```
+
+On Fedora, install `libheif-freeworld` from [RPM Fusion](https://rpmfusion.org/Configuration).
 To get a menu entry, "Open With" for images and `.pdn` thumbnails in the file manager, use
 **Register with System** in [Settings → User Interface](Settings#user-interface).
 

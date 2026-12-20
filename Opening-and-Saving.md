@@ -25,9 +25,11 @@
 | JPEG XL | `.jxl` | no | quality, lossless, effort |
 | JPEG XR | `.jxr`, `.wdp`, `.wmp`, `.hdp` | no | quality, bit depth |
 
-HEIC and AVIF photos from phones open turned the right way up. Saving HEIC and AVIF needs an
-encoder on your system; the AppImage brings its own. If none is found, the format is only offered
-for opening.
+HEIC and AVIF photos from phones open turned the right way up. AVIF works everywhere. HEIC uses the
+patented HEVC codec, which the AppImage does not include: install the HEVC plugin of libheif with
+your package manager (`libheif-plugin-libde265` on Ubuntu, `libheif-freeworld` from RPM Fusion on
+Fedora) and the AppImage finds it on its own. Saving HEIC also needs the encoder
+(`libheif-plugin-x265`); without it, HEIC is only offered for opening.
 
 With fewer colors than the image has (for example 8-bit), you choose the dithering and how
 transparent pixels are handled. Images with another color profile can be converted to sRGB when

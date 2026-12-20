@@ -20,7 +20,7 @@ Everything you can do with Zenolith, the native image editor for Linux, explaine
 
 **Getting started**
 
-- [Installation](Installation): AppImage, Debian package or build from source
+- [Installation](Installation): PPA for Ubuntu, COPR for Fedora, Arch Linux, AppImage
 - [The interface](The-Interface): windows, panels, tabs, zoom and the status bar
 
 **Working with images**

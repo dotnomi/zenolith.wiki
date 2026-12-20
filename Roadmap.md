@@ -17,7 +17,8 @@ from the user interface down to packaging, and ships on its own.
 |---|---|
 | **The editor** | Images, layers, all tools, adjustments and effects with live preview, the common file formats and `.pdn`, crash recovery. |
 | **Crash reports** | After a crash, a dialog with the full report and a prefilled issue on GitHub; nothing leaves your computer unless you attach it. |
-| **Nightly builds** | An AppImage and a Debian package for every change, to try new features [before they are released](https://github.com/dotnomi/zenolith-nightly/releases). |
+| **Nightly builds** | AppImage, Debian and Fedora packages for PCs and ARM for every change, to try new features [before they are released](https://github.com/dotnomi/zenolith-nightly/releases). |
+| **Package repositories** | Nightly builds in a PPA for Ubuntu and a COPR for Fedora, updated with the system. |
 
 ## Before the first stable release
 
@@ -26,11 +27,11 @@ from the user interface down to packaging, and ships on its own.
 Install and update Zenolith with the package manager you already use.
 
 - An install command for any distribution
-- A PPA for Ubuntu and its derivatives
-- A package in the AUR for Arch Linux
+- ~~A PPA for Ubuntu and its derivatives~~ done, also a COPR for Fedora
+- A package in the AUR for Arch Linux (waiting for AUR registration, [#7](https://github.com/dotnomi/zenolith/issues/7))
 
-**Done when** `apt install zenolith` or `yay -S zenolith` works and updates arrive with the system
-updates.
+**Done when** `apt install zenolith`, `dnf install zenolith` or `yay -S zenolith` works and updates
+arrive with the system updates.
 
 ### 2. Stay up to date
 

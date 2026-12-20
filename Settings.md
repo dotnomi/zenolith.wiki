@@ -63,7 +63,7 @@ page also shows the profile of the current image and of your screen.
 | Setting | Meaning |
 |---|---|
 | Check for updates automatically | Looks for a new version at start and then once a day. Zenolith asks once before it ever goes online. |
-| Channel | **Release**: stable versions for everyday use. **Nightly**: a build of every change, with the newest features and possibly new bugs. |
+| Channel | **Release**: stable versions for everyday use. **Nightly**: a daily build with the newest features and possibly new bugs. |
 | Check Now | Looks for a new version right away |
 | Show Update | Opens the update dialog when a new version is available |
 

@@ -1,5 +1,5 @@
-Zenolith has no stable release yet. Until then, install a **nightly build**: it is built from every
-change and contains the newest features. All packages are available for PCs (x86_64) and ARM
+Zenolith has no stable release yet. Until then, install a **nightly build**: it is built once a day and
+contains the newest features. All packages are available for PCs (x86_64) and ARM
 64-bit computers.
 
 ## Contents

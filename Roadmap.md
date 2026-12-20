@@ -17,7 +17,7 @@ from the user interface down to packaging, and ships on its own.
 |---|---|
 | **The editor** | Images, layers, all tools, adjustments and effects with live preview, the common file formats and `.pdn`, crash recovery. |
 | **Crash reports** | After a crash, a dialog with the full report and a prefilled issue on GitHub; nothing leaves your computer unless you attach it. |
-| **Nightly builds** | AppImage, Debian and Fedora packages for PCs and ARM for every change, to try new features [before they are released](https://github.com/dotnomi/zenolith-nightly/releases). |
+| **Nightly builds** | AppImage, Debian and Fedora packages for PCs and ARM every day, to try new features [before they are released](https://github.com/dotnomi/zenolith-nightly/releases). |
 | **Package repositories** | Nightly builds in a PPA for Ubuntu and a COPR for Fedora, updated with the system. |
 | **Stay up to date** | A *Release* or *Nightly* channel in the settings, a notice and an update button when a new version is out, and an AppImage that updates itself with a checked signature. |
 | **Modern file formats** | Open and save HEIC, AVIF, JPEG XL and JPEG XR, with color profiles and metadata. |
